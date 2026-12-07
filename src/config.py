@@ -24,7 +24,7 @@ EXP1_TIMING_MC_PATHS = 400_000  # draws for the early/late coupling (Theorem 3.7
 
 # ---------------------------------------------------------------- Experiment 2
 EXP2_GRID_DT = 1e-3  # quadrature step for hazard integrals (years); not specified in the paper
-EXP2_MC_PATHS = 400_000  # Monte Carlo draws for the common-shock coupling; not specified
+EXP2_MC_PATHS = 4_000_000  # Monte Carlo draws for the common-shock coupling; not specified
 EXP2_HORIZON = 5.0  # maturity T of the bucket (years) for the Monte Carlo check; not specified
 EXP2_RANGE_L = 0.5  # intensity cap L for the range experiment; not specified in the paper
 EXP2_RANGE_RANDOM_PAIRS = 20_000  # random admissible hazard pairs scanned (Theorem 4.6); not specified
@@ -55,11 +55,11 @@ PIT_UPGRADE_SCALE_REC = 0.55  # recession mean / long-run upgrade rate; not spec
 # regional / vintage stand-ins (multipliers applied to the global average matrix; not in the paper)
 US_DEFAULT_MULT = 1.1
 EUROPE_DEFAULT_MULT = [0.0, 0.0, 0.4, 0.5, 0.45, 0.45, 0.6]
-EUROPE_DOWN_MULT = 0.9
-EUROPE_UP_MULT = 1.05
+EUROPE_DOWN_MULT = 1.2
+EUROPE_UP_MULT = 1.35
 VINTAGE_DEFAULT_MULT = [0.0, 0.0, 0.0, 0.5, 0.4, 1.3, 1.1]
-VINTAGE_DOWN_MULT = 0.9
-VINTAGE_UP_MULT = 1.3
+VINTAGE_DOWN_MULT = 0.55
+VINTAGE_UP_MULT = 0.55
 
 # ---------------------------------------------------------------- Experiment 5
 EXP5_MATURITIES = list(range(2, 11))  # bond maturities N (Figure 1)

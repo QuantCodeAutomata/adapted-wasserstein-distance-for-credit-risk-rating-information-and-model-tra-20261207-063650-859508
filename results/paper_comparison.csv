@@ -98,18 +98,18 @@ exp4,Krylov singular value 4 (review),0.0049341490058365,0.0043,partially reprod
 exp4,Krylov singular value 5 (review),0.0001067100223822,8.1e-05,partially reproduced,0.31740768373086414
 exp4,Krylov singular value 6 (review),1.3105658188839493e-06,9e-07,reproduced,0.45618424320438816
 exp4,Krylov singular value 7 (review),1.0330752931506364e-08,6e-09,reproduced,0.7217921552510607
-exp5,Table 1 US_vs_Europe N2_BBB,0.015242220161267,0.033,not reproduced,-0.5381145405676667
-exp5,Table 1 US_vs_Europe N2_BB,0.0320326652618087,0.044,partially reproduced,-0.27198488041343855
-exp5,Table 1 US_vs_Europe N2_B,0.0940144936310324,0.125,partially reproduced,-0.24788405095174082
-exp5,Table 1 US_vs_Europe N10_BBB,0.0889207380212357,0.135,partially reproduced,-0.3413278665093652
-exp5,Table 1 US_vs_Europe N10_BB,0.1601544138386973,0.2,reproduced,-0.19922793080651355
-exp5,Table 1 US_vs_Europe N10_B,0.2134750797145618,0.246,partially reproduced,-0.13221512311153735
-exp5,Table 1 Average_vs_2024 N2_BBB,0.0303677479638702,0.027,partially reproduced,0.12473140606926666
-exp5,Table 1 Average_vs_2024 N2_BB,0.0855617633445255,0.068,partially reproduced,0.25826122565478676
-exp5,Table 1 Average_vs_2024 N2_B,0.080544229404808,0.128,partially reproduced,-0.3707482077749375
-exp5,Table 1 Average_vs_2024 N10_BBB,0.135127506905474,0.157,partially reproduced,-0.13931524264029294
-exp5,Table 1 Average_vs_2024 N10_BB,0.2492690804676125,0.291,partially reproduced,-0.14340522176078171
-exp5,Table 1 Average_vs_2024 N10_B,0.254270156092703,0.306,partially reproduced,-0.16905177747482683
+exp5,Table 1 US_vs_Europe N2_BBB,0.0194718347822322,0.033,partially reproduced,-0.40994440053841824
+exp5,Table 1 US_vs_Europe N2_BB,0.0463954177072884,0.044,reproduced,0.054441311529281944
+exp5,Table 1 US_vs_Europe N2_B,0.1089002532397515,0.125,partially reproduced,-0.128797974081988
+exp5,Table 1 US_vs_Europe N10_BBB,0.1065402963366093,0.135,partially reproduced,-0.21081261972882004
+exp5,Table 1 US_vs_Europe N10_BB,0.1878607363337617,0.2,reproduced,-0.06069631833119149
+exp5,Table 1 US_vs_Europe N10_B,0.2275131318414776,0.246,reproduced,-0.07514987056309921
+exp5,Table 1 Average_vs_2024 N2_BBB,0.0272249430467084,0.027,reproduced,0.008331223952162937
+exp5,Table 1 Average_vs_2024 N2_BB,0.0807367650508799,0.068,partially reproduced,0.18730536839529255
+exp5,Table 1 Average_vs_2024 N2_B,0.1114118769346263,0.128,partially reproduced,-0.12959471144823204
+exp5,Table 1 Average_vs_2024 N10_BBB,0.1589630492432031,0.157,reproduced,0.012503498364350898
+exp5,Table 1 Average_vs_2024 N10_BB,0.3027156608838786,0.291,reproduced,0.0402600030373835
+exp5,Table 1 Average_vs_2024 N10_B,0.3010470491710482,0.306,reproduced,-0.016186113820103945
 exp5,Table 1 PIT_expansion_vs_TTC N2_BBB,0.0213152961759018,0.029,partially reproduced,-0.26498978703786896
 exp5,Table 1 PIT_expansion_vs_TTC N2_BB,0.0441665482433011,0.056,partially reproduced,-0.21131163851248036
 exp5,Table 1 PIT_expansion_vs_TTC N2_B,0.0944321803239041,0.106,partially reproduced,-0.10913037430279146
@@ -130,12 +130,84 @@ exp5,Table 1 TTC_vs_no_information N10_BB,0.5002967359601949,0.488,reproduced,0.
 exp5,Table 1 TTC_vs_no_information N10_B,0.6713408363899501,0.666,reproduced,0.008019273858783916
 exp5,monotonicity violation global,0.0001900669019243,0.0003,partially reproduced,-0.36644366025233327
 exp5,monotonicity violation US,0.0001900669019243,0.0003,partially reproduced,-0.36644366025233327
-exp5,monotonicity violation EU,0.0002772201344365,0.0011,not reproduced,-0.7479816959668182
-exp5,monotonicity violation 2024,0.0002772201344365,0.0,reproduced,
+exp5,monotonicity violation EU,0.0003696268459154,0.0011,not reproduced,-0.6639755946223636
+exp5,monotonicity violation 2024,0.0001694123043779,0.0,reproduced,
 exp5,monotonicity violation regime_model,0.0002542197585577,0.0016,not reproduced,-0.8411126509014376
 exp5,mobility index US,0.1678323570033898,0.16,reproduced,0.04895223127118625
-exp5,mobility index EU,0.1319027654296585,0.157,partially reproduced,-0.1598549972633216
+exp5,mobility index EU,0.1621943980399532,0.157,reproduced,0.03308533783409679
 exp5,mobility index global,0.1616366082705354,0.155,reproduced,0.04281682755184121
-exp5,mobility index 2024,0.1742825380706204,0.11,not reproduced,0.5843867097329128
+exp5,mobility index 2024,0.1236302126610919,0.11,partially reproduced,0.1239110241917446
 exp5,mobility index expansion,0.1530422060631493,0.137,partially reproduced,0.11709639462152768
 exp5,mobility index recession,0.2096463186587163,0.203,reproduced,0.03274048600352851
+exp5,Table 2 US_vs_Europe BBB AW2,0.0522692484430577,0.073,partially reproduced,-0.28398289804030546
+exp5,Table 2 US_vs_Europe BBB t1_abs_dprice,0.0004958991497309,0.0004,partially reproduced,0.23974787432725006
+exp5,Table 2 US_vs_Europe BBB t1_R2,0.0039791942525868,0.0034,partially reproduced,0.1703512507608235
+exp5,Table 2 US_vs_Europe BBB t1_R1,0.0033711610672508,0.0034,reproduced,-0.008482039043882268
+exp5,Table 2 US_vs_Europe BBB t1_bound,0.1032907545632087,0.145,partially reproduced,-0.2876499685295951
+exp5,Table 2 US_vs_Europe BBB t4_abs_dprice,0.0003496540585397,0.0006,partially reproduced,-0.4172432357671666
+exp5,Table 2 US_vs_Europe BBB t4_R2,0.0055826226714911,0.0062,reproduced,-0.09957698846917734
+exp5,Table 2 US_vs_Europe BBB t4_R1,0.0053639983956021,0.0056,reproduced,-0.042143143642482186
+exp5,Table 2 US_vs_Europe BB AW2,0.1134014648321436,0.12,reproduced,-0.054987793065469984
+exp5,Table 2 US_vs_Europe BB t1_abs_dprice,0.0021375706189664,0.0015,partially reproduced,0.4250470793109333
+exp5,Table 2 US_vs_Europe BB t1_R2,0.0210427505660801,0.0211,reproduced,-0.0027132433137394447
+exp5,Table 2 US_vs_Europe BB t1_R1,0.0190232073245387,0.0191,reproduced,-0.004020558924675425
+exp5,Table 2 US_vs_Europe BB t1_bound,0.2127715001647857,0.228,reproduced,-0.06679166594392245
+exp5,Table 2 US_vs_Europe BB t4_abs_dprice,0.0028029962097942,0.0032,partially reproduced,-0.12406368443931251
+exp5,Table 2 US_vs_Europe BB t4_R2,0.0247685257735042,0.0216,partially reproduced,0.14669100803260185
+exp5,Table 2 US_vs_Europe BB t4_R1,0.0278591369133224,0.0242,partially reproduced,0.15120400468274384
+exp5,Table 2 US_vs_Europe B AW2,0.1755977379944768,0.206,partially reproduced,-0.1475837961433164
+exp5,Table 2 US_vs_Europe B t1_abs_dprice,0.0058048841671421,0.0041,partially reproduced,0.4158254066200243
+exp5,Table 2 US_vs_Europe B t1_R2,0.0761777080000584,0.0611,partially reproduced,0.24677099836429447
+exp5,Table 2 US_vs_Europe B t1_R1,0.06898322205903,0.0564,partially reproduced,0.22310677409627663
+exp5,Table 2 US_vs_Europe B t1_bound,0.3034524060153196,0.366,partially reproduced,-0.1708950655319137
+exp5,Table 2 US_vs_Europe B t4_abs_dprice,0.0083902691744388,0.0139,partially reproduced,-0.3963835126303021
+exp5,Table 2 US_vs_Europe B t4_R2,0.0672182968147363,0.0554,partially reproduced,0.2133266573057095
+exp5,Table 2 US_vs_Europe B t4_R1,0.0747260230153277,0.0769,reproduced,-0.02827018185529644
+exp5,Table 2 Average_vs_2024 BBB AW2,0.0784676206392806,0.075,reproduced,0.04623494185707474
+exp5,Table 2 Average_vs_2024 BBB t1_abs_dprice,0.0005256183468242,0.0012,not reproduced,-0.5619847109798333
+exp5,Table 2 Average_vs_2024 BBB t1_R2,0.0028918021466911,0.0031,reproduced,-0.06716059784158061
+exp5,Table 2 Average_vs_2024 BBB t1_R1,0.0031114685869715,0.0029,reproduced,0.07292020240396563
+exp5,Table 2 Average_vs_2024 BBB t1_bound,0.1558305270610335,0.148,reproduced,0.05290896662860484
+exp5,Table 2 Average_vs_2024 BBB t4_abs_dprice,0.0008049339522637,0.0003,not reproduced,1.683113174212334
+exp5,Table 2 Average_vs_2024 BBB t4_R2,0.0030680456264761,0.0027,partially reproduced,0.13631319499114805
+exp5,Table 2 Average_vs_2024 BBB t4_R1,0.0050507729221925,0.0217,not reproduced,-0.7672454874565667
+exp5,Table 2 Average_vs_2024 BB AW2,0.1887266140656066,0.173,reproduced,0.09090528361622315
+exp5,Table 2 Average_vs_2024 BB t1_abs_dprice,0.0009552867476258,0.0025,not reproduced,-0.6178853009496801
+exp5,Table 2 Average_vs_2024 BB t1_R2,0.0124819376400192,0.0135,reproduced,-0.07541202666524448
+exp5,Table 2 Average_vs_2024 BB t1_R1,0.01747235407987,0.0164,reproduced,0.06538744389451201
+exp5,Table 2 Average_vs_2024 BB t1_bound,0.3619586629907906,0.337,reproduced,0.0740613145127317
+exp5,Table 2 Average_vs_2024 BB t4_abs_dprice,0.0030489453529352,0.0028,reproduced,0.08890905461971434
+exp5,Table 2 Average_vs_2024 BB t4_R2,0.0299396184660255,0.0238,partially reproduced,0.2579671624380461
+exp5,Table 2 Average_vs_2024 BB t4_R1,0.0269441386064797,0.0323,partially reproduced,-0.16581614221425087
+exp5,Table 2 Average_vs_2024 B AW2,0.2188354719100118,0.241,reproduced,-0.09196899622401743
+exp5,Table 2 Average_vs_2024 B t1_abs_dprice,0.0068117128061181,0.0003,not reproduced,21.705709353727002
+exp5,Table 2 Average_vs_2024 B t1_R2,0.0562786006403479,0.0632,partially reproduced,-0.10951581265272323
+exp5,Table 2 Average_vs_2024 B t1_R1,0.0646937871007539,0.056,partially reproduced,0.15524619822774807
+exp5,Table 2 Average_vs_2024 B t1_bound,0.3963105009866778,0.436,reproduced,-0.0910309610397298
+exp5,Table 2 Average_vs_2024 B t4_abs_dprice,0.0028020009847207,0.0167,not reproduced,-0.8322155098969641
+exp5,Table 2 Average_vs_2024 B t4_R2,0.0602963288824805,0.0372,not reproduced,0.6208690559806588
+exp5,Table 2 Average_vs_2024 B t4_R1,0.074105511698116,0.0749,reproduced,-0.010607320452389853
+exp5,Table 2 PIT_recession_vs_TTC BBB AW2,0.0921437158093354,0.11,partially reproduced,-0.16232985627876906
+exp5,Table 2 PIT_recession_vs_TTC BBB t1_abs_dprice,0.0035982563515262,0.0052,partially reproduced,-0.3080276247065
+exp5,Table 2 PIT_recession_vs_TTC BBB t1_R2,0.0040670081915432,0.0045,reproduced,-0.09622040187928879
+exp5,Table 2 PIT_recession_vs_TTC BBB t1_R1,0.0073457204124778,0.0101,partially reproduced,-0.27270094925962374
+exp5,Table 2 PIT_recession_vs_TTC BBB t1_bound,0.1820828063671126,0.217,partially reproduced,-0.1609087264188359
+exp5,Table 2 PIT_recession_vs_TTC BBB t4_abs_dprice,0.0008220813331719,0.0011,partially reproduced,-0.25265333348009095
+exp5,Table 2 PIT_recession_vs_TTC BBB t4_R2,0.0064522391000706,0.0071,reproduced,-0.09123392956752123
+exp5,Table 2 PIT_recession_vs_TTC BBB t4_R1,0.007297300330109,0.0088,partially reproduced,-0.17076132612397737
+exp5,Table 2 PIT_recession_vs_TTC BB AW2,0.1893226587297312,0.211,partially reproduced,-0.10273621455103696
+exp5,Table 2 PIT_recession_vs_TTC BB t1_abs_dprice,0.0124119882992741,0.016,partially reproduced,-0.2242507312953687
+exp5,Table 2 PIT_recession_vs_TTC BB t1_R2,0.0227940466665305,0.0247,reproduced,-0.07716410256961541
+exp5,Table 2 PIT_recession_vs_TTC BB t1_R1,0.031371642996434,0.0388,partially reproduced,-0.19145250009190717
+exp5,Table 2 PIT_recession_vs_TTC BB t1_bound,0.3556998050748332,0.397,partially reproduced,-0.10403071769563436
+exp5,Table 2 PIT_recession_vs_TTC BB t4_abs_dprice,0.004228431796091,0.0033,partially reproduced,0.28134296851242424
+exp5,Table 2 PIT_recession_vs_TTC BB t4_R2,0.0329952904358474,0.0321,reproduced,0.02789066778340831
+exp5,Table 2 PIT_recession_vs_TTC BB t4_R1,0.0321947642882139,0.0358,partially reproduced,-0.10070490815044975
+exp5,Table 2 PIT_recession_vs_TTC B AW2,0.3057988688907155,0.33,reproduced,-0.0733367609372258
+exp5,Table 2 PIT_recession_vs_TTC B t1_abs_dprice,0.041780221650035,0.0479,partially reproduced,-0.12776155219133614
+exp5,Table 2 PIT_recession_vs_TTC B t1_R2,0.078789082228876,0.0743,reproduced,0.060418334170605555
+exp5,Table 2 PIT_recession_vs_TTC B t1_R1,0.0896497854571162,0.1004,partially reproduced,-0.10707385002872312
+exp5,Table 2 PIT_recession_vs_TTC B t1_bound,0.5247843829928823,0.57,reproduced,-0.0793256438721362
+exp5,Table 2 PIT_recession_vs_TTC B t4_abs_dprice,0.0019685675326415,0.001,not reproduced,0.9685675326415
+exp5,Table 2 PIT_recession_vs_TTC B t4_R2,0.0724918162974141,0.0691,reproduced,0.049085619354762654
+exp5,Table 2 PIT_recession_vs_TTC B t4_R1,0.0908994057915595,0.0808,partially reproduced,0.12499264593514238

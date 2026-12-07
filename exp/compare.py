@@ -83,6 +83,12 @@ def exp5_rows() -> list[dict]:
     diag = pd.read_csv(RESULTS / "exp5_diagnostics.csv").set_index("matrix")
     rows += [row("exp5", f"monotonicity violation {k}", diag.loc[k, "monotonicity_violation"], v) for k, v in ref.MONOTONICITY.items()]
     rows += [row("exp5", f"mobility index {k}", diag.loc[k, "mobility_index"], v) for k, v in ref.MOBILITY.items()]
+    t2 = pd.read_csv(RESULTS / "exp5_table2.csv")
+    for (name, rating), vals in ref.TABLE2.items():
+        one = t2[(t2["comparison"] == name) & (t2["rating"] == rating)].set_index("t")
+        ours = [one.loc[1, "AW2"], one.loc[1, "abs_dprice"], one.loc[1, "R2"], one.loc[1, "R1"], one.loc[1, "bound_3_20"],
+                one.loc[4, "abs_dprice"], one.loc[4, "R2"], one.loc[4, "R1"]]
+        rows += [row("exp5", f"Table 2 {name} {rating} {col}", o, p) for col, o, p in zip(ref.TABLE2_COLUMNS, ours, vals)]
     return rows
 
 
