@@ -18,7 +18,7 @@ import pandas as pd
 from src import adapted_distance as ad
 from src import config
 from src import rating_chain as rc
-from src import sp_matrix as sm
+from data import generate_synthetic as sm
 from src import straddle as st
 
 RESULTS = Path(__file__).resolve().parents[1] / "results"

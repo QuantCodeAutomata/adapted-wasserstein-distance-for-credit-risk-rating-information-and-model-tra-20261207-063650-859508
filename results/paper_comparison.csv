@@ -1,0 +1,141 @@
+experiment,metric,ours,paper,verdict,rel_diff
+exp2,filtered example: roll_residual_E|eps|,0.1565973545791759,0.156597,reproduced,2.2642782167579313e-06
+exp2,filtered example: bootstrap_mid_survival,0.8650087071566295,0.865009,reproduced,-3.385437267738356e-07
+exp2,filtered example: market_mid_survival,0.855133237120401,0.855133,reproduced,2.772906682130215e-07
+exp2,filtered example: filtered_hazard_start,0.068,0.068,reproduced,0.0
+exp2,filtered example: filtered_hazard_end,0.0495807182899274,0.049581,reproduced,-5.6818150622757145e-06
+exp2,filtered example: crossing_time,1.8692902035713832,1.87,reproduced,-0.00037957028268283664
+exp2,filtered example: E_psi_flat_bootstrap,0.1565973545791759,0.156597,reproduced,2.2642782167579313e-06
+exp2,filtered example: E_psi_filtered,0.159812230773687,0.159812,reproduced,1.4440322816391323e-06
+exp2,Example 4.12 Psi_T (closed form),0.0365578567013523,0.0366,reproduced,-0.001151456247204871
+exp3,Table 3 Reviews at pins BBB sum_E_abs_eps,0.0250661599514328,0.0212,partially reproduced,0.18236603544494348
+exp3,Table 3 Reviews at pins BBB frechet,0.0250661599514318,0.0212,partially reproduced,0.18236603544489619
+exp3,Table 3 Reviews at pins BBB adapted,0.0250661599514317,0.0212,partially reproduced,0.18236603544489144
+exp3,Table 3 Reviews at pins BBB ratio,1.000000000000042,1.0,reproduced,4.196643033083092e-14
+exp3,Table 3 Reviews at pins BB sum_E_abs_eps,0.099441669290984,0.0903,partially reproduced,0.10123664774068651
+exp3,Table 3 Reviews at pins BB frechet,0.0994416692909842,0.0903,partially reproduced,0.10123664774068881
+exp3,Table 3 Reviews at pins BB adapted,0.0994416692909845,0.0903,partially reproduced,0.10123664774069203
+exp3,Table 3 Reviews at pins BB ratio,0.9999999999999952,1.0,reproduced,-4.773959005888173e-15
+exp3,Table 3 Reviews at pins B sum_E_abs_eps,0.1819284324166329,0.1962,reproduced,-0.07273989593968969
+exp3,Table 3 Reviews at pins B frechet,0.181928432416633,0.1962,reproduced,-0.07273989593968912
+exp3,Table 3 Reviews at pins B adapted,0.181928432416633,0.1962,reproduced,-0.07273989593968912
+exp3,Table 3 Reviews at pins B ratio,0.9999999999999994,1.0,reproduced,-5.551115123125783e-16
+exp3,Table 3 Intra-year migration BBB sum_E_abs_eps,0.0252092677289083,0.0214,partially reproduced,0.178003164902257
+exp3,Table 3 Intra-year migration BBB frechet,0.0280195162824728,0.0237,partially reproduced,0.18225807099041355
+exp3,Table 3 Intra-year migration BBB adapted,0.0282626477318691,0.0239,partially reproduced,0.1825375620028911
+exp3,Table 3 Intra-year migration BBB ratio,0.891964120561933,0.89,reproduced,0.0022068770358797283
+exp3,Table 3 Intra-year migration BB sum_E_abs_eps,0.0948002745429075,0.0863,reproduced,0.09849680814493046
+exp3,Table 3 Intra-year migration BB frechet,0.1049734324155718,0.0959,reproduced,0.09461347670043593
+exp3,Table 3 Intra-year migration BB adapted,0.1075565278702528,0.0979,reproduced,0.09863664831718895
+exp3,Table 3 Intra-year migration BB ratio,0.8813995432919385,0.88,reproduced,0.0015903901044755414
+exp3,Table 3 Intra-year migration B sum_E_abs_eps,0.1359598873529421,0.1467,reproduced,-0.0732114018204356
+exp3,Table 3 Intra-year migration B frechet,0.1818191622844999,0.1948,reproduced,-0.06663674391940502
+exp3,Table 3 Intra-year migration B adapted,0.1853745598816778,0.1993,reproduced,-0.06987175172264022
+exp3,Table 3 Intra-year migration B ratio,0.733433365612431,0.74,reproduced,-0.008873830253471611
+exp3,"Table 3 CIR, sigma = 0.04 - sum_E_abs_eps",0.0247266829385246,0.0247,reproduced,0.0010802809119272016
+exp3,"Table 3 CIR, sigma = 0.04 - frechet",0.0281135184757753,0.0281,reproduced,0.0004810845471637601
+exp3,"Table 3 CIR, sigma = 0.04 - adapted",0.029898880073514,0.0299,reproduced,-3.7455735317720565e-05
+exp3,"Table 3 CIR, sigma = 0.04 - ratio",0.8270103387728164,0.83,reproduced,-0.0036020014785344365
+exp3,"Table 3 CIR, sigma = 0.08 - sum_E_abs_eps",0.0480776751894639,0.0481,reproduced,-0.00046413327517866434
+exp3,"Table 3 CIR, sigma = 0.08 - frechet",0.054721455062151,0.0547,reproduced,0.0003922314835649576
+exp3,"Table 3 CIR, sigma = 0.08 - adapted",0.0581604187420468,0.0582,reproduced,-0.0006800903428385614
+exp3,"Table 3 CIR, sigma = 0.08 - ratio",0.8266390825468105,0.83,reproduced,-0.00404929813637283
+exp3,"Table 3 CIR, sigma = 0.12 - sum_E_abs_eps",0.0688962540262842,0.0689,reproduced,-5.43682687344249e-05
+exp3,"Table 3 CIR, sigma = 0.12 - frechet",0.078447289333302,0.0785,reproduced,-0.0006714734611210171
+exp3,"Table 3 CIR, sigma = 0.12 - adapted",0.0834083233191423,0.0835,reproduced,-0.0010979243216491306
+exp3,"Table 3 CIR, sigma = 0.12 - ratio",0.8260117370141696,0.83,reproduced,-0.0048051361275064175
+exp4,Table 4 intra BB m=1 sum_E_abs_eps,0.0948002745429078,0.0866,reproduced,0.0946913919504366
+exp4,Table 4 intra BB m=2 sum_E_abs_eps,0.0666565737469037,0.0612,reproduced,0.08915970174679257
+exp4,Table 4 intra BB m=3 sum_E_abs_eps,0.0428777607246837,0.0396,reproduced,0.08277173547181059
+exp4,Table 4 intra BB m=4 sum_E_abs_eps,0.024604697427052,0.0229,reproduced,0.07444093567912662
+exp4,Table 4 intra BB m=5 sum_E_abs_eps,0.0117314326927236,0.011,reproduced,0.06649388115669103
+exp4,Table 4 intra BB m=6 sum_E_abs_eps,0.0037302272352485,0.0035,reproduced,0.06577921007099996
+exp4,Table 4 intra BB m=1 sum_E_abs_delta,0.1049324215930058,0.0965,reproduced,0.08738260718140718
+exp4,Table 4 intra BB m=2 sum_E_abs_delta,0.0957487798833774,0.0882,reproduced,0.08558707350768033
+exp4,Table 4 intra BB m=3 sum_E_abs_delta,0.0818208810555535,0.0756,reproduced,0.08228678644912042
+exp4,Table 4 intra BB m=4 sum_E_abs_delta,0.0643983961654847,0.0598,reproduced,0.07689625694790479
+exp4,Table 4 intra BB m=5 sum_E_abs_delta,0.044624217263354,0.0415,reproduced,0.07528234369527703
+exp4,Table 4 intra BB m=6 sum_E_abs_delta,0.0229350073790211,0.0214,reproduced,0.07172931677668695
+exp4,Table 4 intra BB m=1 bootstrap_total_cash,0.0843810071632864,0.0783,reproduced,0.0776629267341815
+exp4,Table 4 intra BB m=2 bootstrap_total_cash,0.0599370880036567,0.0556,reproduced,0.07800517992188315
+exp4,Table 4 intra BB m=3 bootstrap_total_cash,0.0397175942819087,0.037,reproduced,0.07344849410564058
+exp4,Table 4 intra BB m=4 bootstrap_total_cash,0.023464793124644,0.0219,reproduced,0.07145174085132429
+exp4,Table 4 intra BB m=5 bootstrap_total_cash,0.0114579447893479,0.0108,reproduced,0.060920813828509265
+exp4,Table 4 intra BB m=6 bootstrap_total_cash,0.0037255346110129,0.0035,reproduced,0.06443846028939997
+exp4,Table 4 intra BB m=1 market_total_cash,0.0846177243400063,0.0786,reproduced,0.07656137837158146
+exp4,Table 4 intra BB m=2 market_total_cash,0.0295179504282969,0.0294,reproduced,0.004011919329826532
+exp4,Table 4 intra BB m=3 market_total_cash,0.0041618522862338,0.0035,partially reproduced,0.1891006532096572
+exp4,Table 4 intra BB m=4 market_total_cash,7.527434968412844e-06,0.0,reproduced,
+exp4,Table 4 intra BB m=5 market_total_cash,4.576183387045113e-08,0.0,reproduced,
+exp4,Table 4 intra BB m=6 market_total_cash,7.269380958091265e-09,0.0,reproduced,
+exp4,Table 4 intra B m=2 sum_E_abs_eps,0.0636218147704814,0.0659,reproduced,-0.0345703373219818
+exp4,Table 4 intra B m=3 sum_E_abs_eps,0.0366954388909787,0.0335,reproduced,0.09538623555160285
+exp4,Table 4 intra B m=4 sum_E_abs_eps,0.0218306356321894,0.0195,partially reproduced,0.11951977600971278
+exp4,Table 4 intra B m=5 sum_E_abs_eps,0.0108417833480115,0.0097,partially reproduced,0.11770962350634022
+exp4,Table 4 intra B m=6 sum_E_abs_eps,0.0036046200949801,0.0033,reproduced,0.09230911969093938
+exp4,Table 4 intra B m=1 bootstrap_total_cash,0.1255321456824948,0.1335,reproduced,-0.05968430200378436
+exp4,Table 4 intra B m=2 bootstrap_total_cash,0.0581173252827884,0.0626,reproduced,-0.07160822231967415
+exp4,Table 4 intra B m=3 bootstrap_total_cash,0.0355033373250119,0.032,partially reproduced,0.10947929140662192
+exp4,Table 4 intra B m=4 bootstrap_total_cash,0.0210747379812819,0.019,partially reproduced,0.10919673585694209
+exp4,Table 4 intra B m=5 bootstrap_total_cash,0.0105906673354595,0.0096,partially reproduced,0.1031945141103647
+exp4,Table 4 intra B m=6 bootstrap_total_cash,0.0035989036175218,0.0032,partially reproduced,0.1246573804755624
+exp4,Table 4 intra B m=1 market_total_cash,0.1257687928667754,0.1339,reproduced,-0.060725968134612396
+exp4,Table 4 intra B m=2 market_total_cash,0.0349053569529182,0.0311,partially reproduced,0.12235874446682322
+exp4,Table 4 intra B m=3 market_total_cash,0.0005358097324702,0.0003,not reproduced,0.7860324415673334
+exp4,Table 4 intra B m=4 market_total_cash,2.9680327113852136e-06,0.0,reproduced,
+exp4,Table 4 intra B m=5 market_total_cash,1.3880441243449436e-06,0.0,reproduced,
+exp4,Table 4 intra B m=6 market_total_cash,9.515887020403011e-09,0.0,reproduced,
+exp4,Review BB m=1 bootstrap_total_cash,0.0889546009819738,0.0825,reproduced,0.07823758766028846
+exp4,Review BB m=2 bootstrap_total_cash,0.063516746893993,0.0588,reproduced,0.08021678391144567
+exp4,Review BB m=3 bootstrap_total_cash,0.0426549061989486,0.0395,reproduced,0.07987104301135695
+exp4,Review BB m=1 market_total_cash,0.0892217200514749,0.0827,reproduced,0.07885997643863243
+exp4,Review BB m=2 market_total_cash,0.0370130892485489,0.0357,reproduced,0.03678121144394678
+exp4,Review BB m=3 market_total_cash,0.0043558994534775,0.0036,partially reproduced,0.20997207041041677
+exp4,Krylov singular value 1 (review),6.4373552171847885,6.45,reproduced,-0.001960431444218859
+exp4,Krylov singular value 2 (review),0.6141289075665081,0.61,reproduced,0.006768700928701766
+exp4,Krylov singular value 3 (review),0.0932858793633438,0.091,reproduced,0.025119553443338508
+exp4,Krylov singular value 4 (review),0.0049341490058365,0.0043,partially reproduced,0.1474765129852326
+exp4,Krylov singular value 5 (review),0.0001067100223822,8.1e-05,partially reproduced,0.31740768373086414
+exp4,Krylov singular value 6 (review),1.3105658188839493e-06,9e-07,reproduced,0.45618424320438816
+exp4,Krylov singular value 7 (review),1.0330752931506364e-08,6e-09,reproduced,0.7217921552510607
+exp5,Table 1 US_vs_Europe N2_BBB,0.015242220161267,0.033,not reproduced,-0.5381145405676667
+exp5,Table 1 US_vs_Europe N2_BB,0.0320326652618087,0.044,partially reproduced,-0.27198488041343855
+exp5,Table 1 US_vs_Europe N2_B,0.0940144936310324,0.125,partially reproduced,-0.24788405095174082
+exp5,Table 1 US_vs_Europe N10_BBB,0.0889207380212357,0.135,partially reproduced,-0.3413278665093652
+exp5,Table 1 US_vs_Europe N10_BB,0.1601544138386973,0.2,reproduced,-0.19922793080651355
+exp5,Table 1 US_vs_Europe N10_B,0.2134750797145618,0.246,partially reproduced,-0.13221512311153735
+exp5,Table 1 Average_vs_2024 N2_BBB,0.0303677479638702,0.027,partially reproduced,0.12473140606926666
+exp5,Table 1 Average_vs_2024 N2_BB,0.0855617633445255,0.068,partially reproduced,0.25826122565478676
+exp5,Table 1 Average_vs_2024 N2_B,0.080544229404808,0.128,partially reproduced,-0.3707482077749375
+exp5,Table 1 Average_vs_2024 N10_BBB,0.135127506905474,0.157,partially reproduced,-0.13931524264029294
+exp5,Table 1 Average_vs_2024 N10_BB,0.2492690804676125,0.291,partially reproduced,-0.14340522176078171
+exp5,Table 1 Average_vs_2024 N10_B,0.254270156092703,0.306,partially reproduced,-0.16905177747482683
+exp5,Table 1 PIT_expansion_vs_TTC N2_BBB,0.0213152961759018,0.029,partially reproduced,-0.26498978703786896
+exp5,Table 1 PIT_expansion_vs_TTC N2_BB,0.0441665482433011,0.056,partially reproduced,-0.21131163851248036
+exp5,Table 1 PIT_expansion_vs_TTC N2_B,0.0944321803239041,0.106,partially reproduced,-0.10913037430279146
+exp5,Table 1 PIT_expansion_vs_TTC N10_BBB,0.1138892426910259,0.129,partially reproduced,-0.11713765355793875
+exp5,Table 1 PIT_expansion_vs_TTC N10_BB,0.2002368555402073,0.22,reproduced,-0.0898324748172396
+exp5,Table 1 PIT_expansion_vs_TTC N10_B,0.2528263304049073,0.277,reproduced,-0.08726956532524442
+exp5,Table 1 PIT_recession_vs_TTC N2_BBB,0.041556290302857,0.053,partially reproduced,-0.21591905088949057
+exp5,Table 1 PIT_recession_vs_TTC N2_BB,0.0859390561912418,0.103,partially reproduced,-0.1656402311529922
+exp5,Table 1 PIT_recession_vs_TTC N2_B,0.1871972989449709,0.215,partially reproduced,-0.12931488862804236
+exp5,Table 1 PIT_recession_vs_TTC N10_BBB,0.1502431014014461,0.166,reproduced,-0.09492107589490313
+exp5,Table 1 PIT_recession_vs_TTC N10_BB,0.2669354033254847,0.287,reproduced,-0.06991148667078491
+exp5,Table 1 PIT_recession_vs_TTC N10_B,0.3406971348446548,0.364,reproduced,-0.06401886031688238
+exp5,Table 1 TTC_vs_no_information N2_BBB,0.06655486114665,0.063,reproduced,0.05642636740714292
+exp5,Table 1 TTC_vs_no_information N2_BB,0.136852833235362,0.134,reproduced,0.021289800263895365
+exp5,Table 1 TTC_vs_no_information N2_B,0.3080209153094121,0.294,reproduced,0.04769018812725215
+exp5,Table 1 TTC_vs_no_information N10_BBB,0.2781295909559519,0.261,reproduced,0.06563061668947089
+exp5,Table 1 TTC_vs_no_information N10_BB,0.5002967359601949,0.488,reproduced,0.025198229426628835
+exp5,Table 1 TTC_vs_no_information N10_B,0.6713408363899501,0.666,reproduced,0.008019273858783916
+exp5,monotonicity violation global,0.0001900669019243,0.0003,partially reproduced,-0.36644366025233327
+exp5,monotonicity violation US,0.0001900669019243,0.0003,partially reproduced,-0.36644366025233327
+exp5,monotonicity violation EU,0.0002772201344365,0.0011,not reproduced,-0.7479816959668182
+exp5,monotonicity violation 2024,0.0002772201344365,0.0,reproduced,
+exp5,monotonicity violation regime_model,0.0002542197585577,0.0016,not reproduced,-0.8411126509014376
+exp5,mobility index US,0.1678323570033898,0.16,reproduced,0.04895223127118625
+exp5,mobility index EU,0.1319027654296585,0.157,partially reproduced,-0.1598549972633216
+exp5,mobility index global,0.1616366082705354,0.155,reproduced,0.04281682755184121
+exp5,mobility index 2024,0.1742825380706204,0.11,not reproduced,0.5843867097329128
+exp5,mobility index expansion,0.1530422060631493,0.137,partially reproduced,0.11709639462152768
+exp5,mobility index recession,0.2096463186587163,0.203,reproduced,0.03274048600352851

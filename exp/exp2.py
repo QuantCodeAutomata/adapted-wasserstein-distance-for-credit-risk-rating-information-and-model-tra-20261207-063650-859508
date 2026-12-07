@@ -66,7 +66,7 @@ def table_range(rng: np.random.Generator) -> pd.DataFrame:
                      "bangbang_schedule_Psi": cx.mismatch_paths(e["a_max"], e["b_max"], dt)["psi"][-1]})
     df = pd.DataFrame(rows)
     equal = df[df["h_a"] == df["h_b"]]
-    df["special_case_2e^-h(1-e^-h)"] = np.where(df["h_a"] == df["h_b"], 2 * np.exp(-df["h_a"]) * (1 - np.exp(-df["h_a"])), np.nan)
+    df["special_case_2e^-h(1-e^-h)"] = np.where((df["h_a"] == df["h_b"]) & (L * T >= 2 * df["h_a"]), 2 * np.exp(-df["h_a"]) * (1 - np.exp(-df["h_a"])), np.nan)
     assert len(equal) > 0
     return df
 
